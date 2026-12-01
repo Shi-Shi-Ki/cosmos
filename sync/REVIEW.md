@@ -27,7 +27,7 @@
 
 ## 依存パッケージ（package.json、lockfile、.npmrc、pnpm-workspace.yaml の変更のみ）
 - lockfile に、package.json の変更から説明できない新しいパッケージが増えているものは Important
-- install スクリプトの許可（onlyBuiltDependencies への追加、ignore-scripts の解除）は Important
+- install スクリプトの許可（onlyBuiltDependencies / allowBuilds への追加、ignore-scripts の解除）は Important
 - `minimumReleaseAge` の削除・短縮、CI の `--frozen-lockfile` / `npm ci` の解除は Important
 
 ## Terraform（*.tf の変更のみ）
